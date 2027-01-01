@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: incubating
 translatedFrom: 'Food/青草茶.md'
-sourceCommitSha: 'bae7bf77dc'
-sourceContentHash: 'sha256:f0c13327384ebe2e'
-sourceBodyHash: 'sha256:ff4f41549ee43a1c'
-translatedAt: '2026-12-31T20:47:22+09:00'
+sourceCommitSha: '77814eb531'
+sourceContentHash: 'sha256:aa4fb73885ce30d1'
+sourceBodyHash: 'sha256:47ec5822d1ecb5f3'
+translatedAt: '2027-01-01T18:40:33+09:00'
 translatedBy: 'anthropic:claude-opus-5-6'
 # 譯者：mendysmile（GitHub），以 AI 翻譯並對照中文複查（issue #2593）。
 # 母語校對：尚未經泰文母語者校對（pending）。
@@ -51,7 +51,7 @@ translatedBy: 'anthropic:claude-opus-5-6'
 
 ![ต้นหญ้าเฉาก๊วยในแปลงปลูก ภาพสาธารณสมบัติ CC0 จาก Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:FilePath/Platostoma_palustre_43898467.jpg)
 
-*ภาพที่ 1｜แปลงหญ้าเฉาก๊วย (仙草, Platostoma palustre) ผู้ถ่ายภาพ Awkwafaba เผยแพร่เป็นสาธารณสมบัติตาม CC0 1.0 [ดูไฟล์และสัญญาอนุญาต](https://commons.wikimedia.org/wiki/File:Platostoma_palustre_43898467.jpg)*
+*ภาพที่ 1｜แปลงหญ้าเฉาก๊วย (仙草, Platostoma palustre) ผู้ถ่ายภาพ เย่จื่อ (葉子) เผยแพร่เป็นสาธารณสมบัติตาม CC0 1.0 [ดูไฟล์และสัญญาอนุญาต](https://commons.wikimedia.org/wiki/File:Platostoma_palustre_43898467.jpg)*
 
 | พืช | บทบาทในเรื่องเล่าของชาสมุนไพร | สิ่งที่ผู้อ่านควรระวัง |
 | --- | --- | --- |
@@ -65,9 +65,9 @@ translatedBy: 'anthropic:claude-opus-5-6'
 
 จุดสำคัญของตารางนี้ไม่ใช่การสอนผสมชา แต่เป็นการเตือนผู้อ่านว่า ความรู้เรื่องชาสมุนไพรมีอย่างน้อยสามชั้น ชั้นแรกคือการจำแนกพืช ชั้นที่สองคือวิธีที่ร้านในท้องถิ่นจัดการและจับคู่วัตถุดิบ ชั้นที่สามจึงเป็นความเข้าใจของผู้ดื่มต่อรสชาติและความรู้สึกของร่างกาย รู้แค่ชั้นแรกยังไม่พอที่จะทำสองชั้นหลังได้อย่างปลอดภัย[^1][^4][^5]
 
-![ต้นและช่อดอกของปืนนกไส้ ภาพ CC BY 2.0 จาก Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:FilePath/Bidens_pilosa_plant9_(14975779970).jpg)
+![ต้นและช่อดอกของปืนนกไส้ ภาพ CC BY 2.0 จาก Wikimedia Commons](<https://commons.wikimedia.org/wiki/Special:FilePath/Bidens_pilosa_plant9_(14975779970).jpg>)
 
-*ภาพที่ 3｜ต้นปืนนกไส้ (咸豐草, Bidens pilosa) ผู้ถ่ายภาพ Harry Rose ใช้สัญญาอนุญาต CC BY 2.0 ระบุชื่อตามที่ผู้สร้างสรรค์กำหนด [ดูไฟล์และสัญญาอนุญาต](https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg)*
+*ภาพที่ 3｜ต้นปืนนกไส้ (咸豐草, Bidens pilosa) ผู้ถ่ายภาพ Harry Rose ใช้สัญญาอนุญาต CC BY 2.0 ระบุชื่อตามที่ผู้สร้างสรรค์กำหนด [ดูไฟล์และสัญญาอนุญาต](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)*
 
 ภาพถ่ายพืชใน Wikimedia Commons เป็นทางเข้าสู่ความรู้สาธารณะอีกทางหนึ่ง ภาพหญ้าเฉาก๊วยใช้ CC0 ภาพพลูคาวเป็นภาพที่ผู้ถ่ายมอบเป็นสาธารณสมบัติ และภาพปืนนกไส้ใช้ CC BY 2.0 บทความนี้ใช้ภาพเหล่านี้เป็นเพียงตัวอย่างรูปร่างหน้าตาและการอนุญาตใช้ภาพ ไม่ถือว่าภาพถ่ายเป็นหลักฐานพิสูจน์ตัวยาสมุนไพร และไม่ได้ตีความการอนุญาตให้ใช้ภาพอย่างเสรีผิดไปเป็นการเก็บพืชได้อย่างเสรี[^9][^10][^11]
 
@@ -134,18 +134,27 @@ translatedBy: 'anthropic:claude-opus-5-6'
 ด้านล่างนี้มีเฉพาะแหล่งข้อมูลที่เป็นข้อความที่รองรับเนื้อหาด้านประวัติศาสตร์ วัฒนธรรม ความรู้เรื่องพืช ความปลอดภัยของอาหาร และการปรับตัวในบทความ ข้อมูลไฟล์ภาพและสัญญาอนุญาตแยกไว้ในส่วนถัดไป
 
 [^1]: [คลังข้อมูลดิจิทัล Academia Sinica (中央研究院數位典藏資源網): บทความพิเศษ "ชาสมุนไพร" (青草茶)](https://digiarch.sinica.edu.tw/content/subject/resource_content.jsp?oid=16797271&queryType=qc) — ชื่อเรียกทั่วไปของชาสมุนไพร ชนิดของวัตถุดิบ ความแตกต่างตามท้องถิ่น ร้านสมุนไพร และการสืบทอดสูตร
+
 [^2]: [เฉิน กุ้ยหวง (陳貴凰), "การศึกษาวัฒนธรรมชาสมุนไพรของไต้หวัน" (臺灣青草茶文化之研究), Airiti Library](https://www.airitilibrary.com/Article/Detail/20725388-201209-201209280007-201209280007-35-73) — บทคัดย่องานวิจัย ค.ศ. 2012 ครอบคลุมการสัมภาษณ์ผู้เชี่ยวชาญ 10 คน ประสบการณ์การดื่ม การทำเป็นธุรกิจ และความท้าทายในการสืบทอด
+
 [^3]: [คลังความทรงจำทางวัฒนธรรมแห่งชาติไต้หวัน (國家文化記憶庫): "การปรับร้านสมุนไพรให้ทันสมัย" (青草店的現代化轉型)](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Invisible&id=566252) — กรณีการย้ายร้าน การปรับปรุงร้านสมุนไพรเหล่าจี้อัน และการปรับตัวของวัฒนธรรมสมุนไพร
+
 [^4]: [พิพิธภัณฑ์วิทยาศาสตร์ธรรมชาติแห่งชาติไต้หวัน (國立自然科學博物館): นิทรรศการพิเศษ "เย็นใจ เจริญอาหาร: พืชในชาสมุนไพรไต้หวัน" (心涼脾土開－台灣青草茶植物特展)](https://www.nmns.edu.tw/ch/exhibitions/special-exhibitions/Exhibition-000193/) — คำอธิบายนิทรรศการเรื่องพืชพื้นถิ่นที่ใช้ทำชาสมุนไพร การต้มและการปรุง แนวคิดในการดื่ม และพัฒนาการในไต้หวัน
+
 [^5]: [Heho 健康: "ดื่มชาสมุนไพรคลายร้อน ลดความร้อนในร่างกาย! เภสัชกรสอนทำเองจากสมุนไพรจีนห้าชนิด ช่วยดูแลน้ำตาลในเลือด" (喝青草茶消暑退火！藥師教從五種中藥材自製顧血糖)](https://heho.com.tw/archives/230587) — สูตรที่ขายในท้องตลาด การเติมน้ำตาล และข้อควรระวังในการดื่มของคนบางกลุ่ม บทความนี้ใช้เป็นแหล่งเตือนความเสี่ยงเท่านั้น
+
 [^6]: [สำนักงานอาหารและยาไต้หวัน กระทรวงสาธารณสุขและสวัสดิการไต้หวัน (衛生福利部食品藥物管理署): "ประกาศผลการตรวจสอบและสุ่มตรวจเครื่องดื่มและของหวานน้ำแข็งฤดูร้อน ค.ศ. 2017 – ชาสมุนไพร" (公布106年「夏季飲冰品-青草茶稽查抽驗」結果)](https://www.fda.gov.tw/TC/siteContent.aspx?sid=9800) — หน้าเว็บทางการที่นำชาสมุนไพรเข้าอยู่ในการตรวจสอบและสุ่มตรวจเครื่องดื่มและของหวานน้ำแข็งฤดูร้อน
+
 [^7]: [กระทรวงสาธารณสุขและสวัสดิการไต้หวัน (衛生福利部): "ผลการดำเนินโครงการตรวจสอบเครื่องดื่มและของหวานน้ำแข็งปรุงสด ค.ศ. 2023" (112年度現場調製飲品及冰品稽查專案執行結果)](https://www.mohw.gov.tw/fp-16-75355-1.html) — ผลการตรวจเครื่องดื่มปรุงสด ผู้ประกอบการชาสมุนไพร และสุขอนามัยอาหาร ค.ศ. 2023
+
 [^8]: [เว็บไซต์ "เกาะแห่งพิพิธภัณฑ์" กระทรวงวัฒนธรรมไต้หวัน (文化部博物之島): "ดูแลสุขภาพตามสี่ฤดูและปักษ์ฤดูกาล สมุนไพรบำรุงสุขภาพพื้นถิ่น" (四季節氣養生本土保健青草)](https://museums.moc.gov.tw/MocEntrance/Detail?activityId=173cf1de-9fa2-422b-976b-4a1feb54c429&CurrentAction=ReviewIndex) — หน้ากิจกรรมที่พิพิธภัณฑ์วัฒนธรรมท้องถิ่นให้ความรู้ทางวัฒนธรรมผ่านสมุนไพรที่ใช้เป็นยา ฤดูกาล และการทำชาสมุนไพร
 
 ## แหล่งที่มาของภาพ
 
 ด้านล่างนี้มีเฉพาะหน้าไฟล์ ผู้ถ่ายภาพ และสัญญาอนุญาตของภาพพืชสามภาพในบทความ ภาพฝังด้วยลิงก์ตรง `Special:FilePath` ของ Wikimedia Commons ไม่ได้ดาวน์โหลดเข้ามาในโครงการ
 
-[^9]: [Wikimedia Commons: File:Platostoma palustre 43898467.jpg](https://commons.wikimedia.org/wiki/File:Platostoma_palustre_43898467.jpg) — ภาพแปลงหญ้าเฉาก๊วย สาธารณสมบัติตาม CC0 1.0 ผู้ถ่ายภาพ Awkwafaba
+[^9]: [Wikimedia Commons: File:Platostoma palustre 43898467.jpg](https://commons.wikimedia.org/wiki/File:Platostoma_palustre_43898467.jpg) — ภาพแปลงหญ้าเฉาก๊วย สาธารณสมบัติตาม CC0 1.0 ผู้ถ่ายภาพ เย่จื่อ (葉子) อัปโหลดโดย Awkwafaba
+
 [^10]: [Wikimedia Commons: File:Houttuynia cordata Chameleon.jpg](https://commons.wikimedia.org/wiki/File:Houttuynia_cordata_Chameleon.jpg) — ภาพพืชสกุลพลูคาว ผู้ถ่ายภาพ HelloMojo มอบเป็นสาธารณสมบัติ
-[^11]: [Wikimedia Commons: File:Bidens pilosa plant9 (14975779970).jpg](https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970) — ดูรายละเอียดเพิ่มเติมในเนื้อหาของลิงก์ต้นทาง
+
+[^11]: [Wikimedia Commons: File:Bidens pilosa plant9 (14975779970).jpg](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>) — ภาพต้นปืนนกไส้ CC BY 2.0 ผู้ถ่ายภาพ Harry Rose
