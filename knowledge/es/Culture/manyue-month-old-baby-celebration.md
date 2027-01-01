@@ -16,8 +16,8 @@ lastVerified: 2026-06-25
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/滿月習俗.md'
-sourceCommitSha: 'c11680e45'
-sourceContentHash: 'sha256:20fc4914964134ca'
+sourceCommitSha: '31fb8abaf1'
+sourceContentHash: 'sha256:af42a1ddfcafebac'
 sourceBodyHash: 'sha256:8a8ea75c56cbd295'
 translatedAt: '2026-12-31T18:45:00+08:00'
 ---
@@ -109,4 +109,4 @@ Ya sea mediante el antiguo deseo de una «cabeza firme» o los modernos «regalo
 
 [^13]: [Diccionario de artefactos folclóricos de Taiwán de Taiwan Historica (Academia Historica): Primer mes](http://dict.th.gov.tw/term/index/2355) — Documenta la ofrenda tradicional de arroz glutinoso y pollo al vino, el ritual exterior con vara de bambú para «gritar al águila» y el obsequio de pasteles de tortuga roja junto con pastel de arroz y yóufàn.
 
-[^14]: [Portal de Ritos y Honores del Ministerio del Interior: Ritos modernos de nacimiento para los ciudadanos](https://www.moi.gov.tw/cl.aspx?n=3124) — Guía oficial del Ministerio del Interior que describe la convención de entregar arroz glutinoso para niños y pastel para niñas en el primer mes, así como la libre elección actual sin distinción de género.
+[^14]: [Portal de Ritos y Honores del Ministerio del Interior: Ritos modernos de nacimiento para los ciudadanos](https://www.taiping.taichung.gov.tw/media/719993/%E7%8F%BE%E4%BB%A3%E5%9C%8B%E6%B0%91%E7%94%9F%E8%82%B2%E7%A6%AE.pdf) — Guía oficial del Ministerio del Interior que describe la convención de entregar arroz glutinoso para niños y pastel para niñas en el primer mes, así como la libre elección actual sin distinción de género.

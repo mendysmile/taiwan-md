@@ -16,8 +16,8 @@ lastVerified: 2026-06-25
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/滿月習俗.md'
-sourceCommitSha: 'c11680e45'
-sourceContentHash: 'sha256:20fc4914964134ca'
+sourceCommitSha: '31fb8abaf1'
+sourceContentHash: 'sha256:af42a1ddfcafebac'
 sourceBodyHash: 'sha256:8a8ea75c56cbd295'
 translatedAt: '2026-12-31T18:45:00+08:00'
 ---
@@ -109,4 +109,4 @@ Seja o antigo "cabeça dura", seja a moderna "caixa de caridade", estes rituais 
 
 [^13]: [Dicionário de Artefactos Folclóricos de Taiwan de Taiwan Historica (Academia Historica): Mês Completo](http://dict.th.gov.tw/term/index/2355) — Regista o culto aos antepassados com arroz glutinoso e frango ao vinho, o ritual exterior "gritar para o gavião" com vara de bambu e a partilha dos bolos de tartaruga vermelha maternos com bolo de arroz e yóufàn.
 
-[^14]: [Portal de Ritos e Honras do Ministério do Interior: Ritos Modernos de Nascimento para os Cidadãos](https://www.moi.gov.tw/cl.aspx?n=3124) — Guia oficial do Ministério do Interior sobre a convenção de oferecer arroz glutinoso para meninos e bolo para meninas, bem como a escolha livre atual independentemente do género.
+[^14]: [Portal de Ritos e Honras do Ministério do Interior: Ritos Modernos de Nascimento para os Cidadãos](https://www.taiping.taichung.gov.tw/media/719993/%E7%8F%BE%E4%BB%A3%E5%9C%8B%E6%B0%91%E7%94%9F%E8%82%B2%E7%A6%AE.pdf) — Guia oficial do Ministério do Interior sobre a convenção de oferecer arroz glutinoso para meninos e bolo para meninas, bem como a escolha livre atual independentemente do género.

@@ -16,8 +16,8 @@ lastVerified: 2026-06-25
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/滿月習俗.md'
-sourceCommitSha: 'c11680e45'
-sourceContentHash: 'sha256:20fc4914964134ca'
+sourceCommitSha: '31fb8abaf1'
+sourceContentHash: 'sha256:af42a1ddfcafebac'
 sourceBodyHash: 'sha256:8a8ea75c56cbd295'
 translatedAt: '2026-12-31T18:45:00+08:00'
 ---
@@ -109,4 +109,4 @@ Baik doa kuno "kepala kuat" maupun "kotak hadiah amal" modern, semua ritual ini 
 
 [^13]: [Kamus Artefak Folklor Taiwan oleh Taiwan Historica (Academia Historica): Bulan Penuh](http://dict.th.gov.tw/term/index/2355) — Mencatat sembahyang leluhur dengan nasi minyak dan ayam arak, ritual "menjerit nama elang" di luar rumah dengan tongkat bambu, serta pembagian sebagian kue kura-kura merah keluarga ibu bersama kue ketan dan nasi minyak.
 
-[^14]: [Portal Tata Upacara dan Kehormatan Kementerian Dalam Negeri: Tata Upacara Kelahiran Warga Modern](https://www.moi.gov.tw/cl.aspx?n=3124) — Panduan resmi Kementerian Dalam Negeri mengenai kebiasaan mengirim nasi minyak untuk bayi laki-laki dan kue untuk bayi perempuan serta kebebasan memilih tanpa batas gender di masa kini.
+[^14]: [Portal Tata Upacara dan Kehormatan Kementerian Dalam Negeri: Tata Upacara Kelahiran Warga Modern](https://www.taiping.taichung.gov.tw/media/719993/%E7%8F%BE%E4%BB%A3%E5%9C%8B%E6%B0%91%E7%94%9F%E8%82%B2%E7%A6%AE.pdf) — Panduan resmi Kementerian Dalam Negeri mengenai kebiasaan mengirim nasi minyak untuk bayi laki-laki dan kue untuk bayi perempuan serta kebebasan memilih tanpa batas gender di masa kini.

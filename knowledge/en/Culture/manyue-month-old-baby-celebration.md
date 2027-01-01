@@ -16,8 +16,8 @@ lastVerified: 2026-06-25
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/滿月習俗.md'
-sourceCommitSha: 'c11680e45'
-sourceContentHash: 'sha256:20fc4914964134ca'
+sourceCommitSha: '31fb8abaf1'
+sourceContentHash: 'sha256:af42a1ddfcafebac'
 sourceBodyHash: 'sha256:8a8ea75c56cbd295'
 translatedAt: '2026-12-31T18:45:00+08:00'
 ---
@@ -109,4 +109,4 @@ Whether it is the ancient "firm head" or the modern "charitable gift box," these
 
 [^13]: [Academia Historica Taiwan Historica Dictionary of Taiwanese Folklore Artifacts: Full Month](http://dict.th.gov.tw/term/index/2355) — Documents traditional full-month worship with oil rice and chicken wine, carrying the baby outdoors with a bamboo chicken-herding stick to chant "calling the eagle," and sharing maternal red tortoise cakes alongside sweet rice cake and oil rice as return gifts.
 
-[^14]: [Ministry of the Interior Rituals and Honors Portal: Modern Citizen Childbirth Rites](https://www.moi.gov.tw/cl.aspx?n=3124) — Official guidebook compiled by the Ministry of the Interior noting the convention of sending oil rice for boys and cakes for girls at full month, and the modern gender-equal practice of choosing freely regardless of sex.
+[^14]: [Ministry of the Interior Rituals and Honors Portal: Modern Citizen Childbirth Rites](https://www.taiping.taichung.gov.tw/media/719993/%E7%8F%BE%E4%BB%A3%E5%9C%8B%E6%B0%91%E7%94%9F%E8%82%B2%E7%A6%AE.pdf) — Official guidebook compiled by the Ministry of the Interior noting the convention of sending oil rice for boys and cakes for girls at full month, and the modern gender-equal practice of choosing freely regardless of sex.
