@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: incubating
 translatedFrom: 'Food/青草茶.md'
-sourceCommitSha: '77814eb531'
-sourceContentHash: 'sha256:aa4fb73885ce30d1'
-sourceBodyHash: 'sha256:47ec5822d1ecb5f3'
-translatedAt: '2027-01-01T18:40:33+09:00'
+sourceCommitSha: '280e6060f0'
+sourceContentHash: 'sha256:ecfc8ceb7783e2a0'
+sourceBodyHash: 'sha256:8061321795ec1ef5'
+translatedAt: '2027-01-02T16:30:31+09:00'
 translatedBy: 'anthropic:claude-opus-5-6'
 # 譯者：mendysmile（GitHub），以 AI 翻譯並對照中文複查（issue #2593）。
 # 母語校對：尚未經泰文母語者校對（pending）。
@@ -67,7 +67,9 @@ translatedBy: 'anthropic:claude-opus-5-6'
 
 ![ต้นและช่อดอกของปืนนกไส้ ภาพ CC BY 2.0 จาก Wikimedia Commons](<https://commons.wikimedia.org/wiki/Special:FilePath/Bidens_pilosa_plant9_(14975779970).jpg>)
 
-*ภาพที่ 3｜ต้นปืนนกไส้ (咸豐草, Bidens pilosa) ผู้ถ่ายภาพ Harry Rose ใช้สัญญาอนุญาต CC BY 2.0 ระบุชื่อตามที่ผู้สร้างสรรค์กำหนด [ดูไฟล์และสัญญาอนุญาต](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)*
+*ภาพที่ 3｜ต้นปืนนกไส้ (咸豐草, Bidens pilosa) ผู้ถ่ายภาพ Harry Rose ใช้สัญญาอนุญาต CC BY 2.0 ระบุชื่อตามที่ผู้สร้างสรรค์กำหนด*
+
+[ดูไฟล์และสัญญาอนุญาต](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)
 
 ภาพถ่ายพืชใน Wikimedia Commons เป็นทางเข้าสู่ความรู้สาธารณะอีกทางหนึ่ง ภาพหญ้าเฉาก๊วยใช้ CC0 ภาพพลูคาวเป็นภาพที่ผู้ถ่ายมอบเป็นสาธารณสมบัติ และภาพปืนนกไส้ใช้ CC BY 2.0 บทความนี้ใช้ภาพเหล่านี้เป็นเพียงตัวอย่างรูปร่างหน้าตาและการอนุญาตใช้ภาพ ไม่ถือว่าภาพถ่ายเป็นหลักฐานพิสูจน์ตัวยาสมุนไพร และไม่ได้ตีความการอนุญาตให้ใช้ภาพอย่างเสรีผิดไปเป็นการเก็บพืชได้อย่างเสรี[^9][^10][^11]
 
